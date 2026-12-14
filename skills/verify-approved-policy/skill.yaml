@@ -1,0 +1,27 @@
+id: verify-approved-policy
+name: Verify Approved Policy
+when_to_use: >
+  Use before quoting any price, discount, refund boundary, dispatch fee,
+  or operational SOP to a customer or team member, and whenever a queued
+  workflow references a cached rule revision.
+inputs:
+  - Customer question, quote request, or cached rule topic and revision number
+  - Connected Teleion Org Brain remote MCP endpoint (https://app.teleionlabs.com/mcp/v1)
+sequence:
+  - Call record_lookup with the policy topic or customer question against the isolated tenant vault
+  - If a workflow carries a cached revision number, also call record_verify_revision to detect STALE_REVISION_QUOTED
+  - Check hold_required and verdict; if APPROVED_CURRENT, extract exact wording, revision_number, and source_ref
+  - If any HOLD_* or NO_APPROVED_RECORD verdict returns, suppress any customer quote and log the blocker for owner sign-off
+validate: >
+  Confirm every stated price, threshold, or policy cites a live
+  revision_number and source_ref from record_lookup, and confirm zero
+  customer quotes were drafted for any topic where hold_required is true.
+returns: >
+  A structured verification memo containing Verdict, Cited Rule, Safe
+  Unsent Draft Reply (only when hold_required is false), and Action Log.
+approval: >
+  Read-only verification runs at L1 automatically; staging a draft policy
+  change via record_stage_draft or sending any external message requires
+  explicit human approval.
+owners:
+  - revision-locked-policy-guard

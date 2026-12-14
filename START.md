@@ -43,7 +43,7 @@ Team files:
 
 ## Index
 
-49 templates. No profile text here — fetch PROFILE.md.
+50 templates. No profile text here — fetch PROFILE.md.
 
 | Name | Why | Category | Lvl | Plugins | Folder |
 | --- | --- | --- | --- | --- | --- |
@@ -76,6 +76,7 @@ Team files:
 | Expense Manager | Totals that reconcile — exceptions that cite the signed policy. | ops | L1 | Gmail, Google Drive | [templates/ops/expense-manager/](templates/ops/expense-manager/) |
 | Incident Desk | A timeline a skeptic can audit — not a production console. | ops | L1 | Slack, GitHub | [templates/ops/incident-desk/](templates/ops/incident-desk/) |
 | New Hire Ramp | A week-one plan a manager can edit — invites stay in draft. | ops | L1 | Google Calendar, Slack | [templates/ops/new-hire-ramp/](templates/ops/new-hire-ramp/) |
+| Policy Guard | Every quote checked against approved revisions — automatic HOLD on pending drafts. | ops | L1 | Teleion Org Brain | [templates/ops/revision-locked-policy-guard/](templates/ops/revision-locked-policy-guard/) |
 | Vendor Inbox | A vendor work list, not a chase bot. | ops | L1 | Gmail, Google Drive | [templates/ops/vendor-inbox/](templates/ops/vendor-inbox/) |
 | Calendar Defender | Draft the decline. Never move the meeting yourself. | personal | L1 | Google Calendar, Slack | [templates/personal/calendar-defender/](templates/personal/calendar-defender/) |
 | Inbox Triage | Buckets and drafts — never send, never delete, never unsubscribe. | personal | L1 | Gmail | [templates/personal/inbox-triage/](templates/personal/inbox-triage/) |

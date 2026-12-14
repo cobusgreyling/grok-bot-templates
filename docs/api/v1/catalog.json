@@ -3,7 +3,7 @@
   "api_version": "v1",
   "schema_revision": "2026-08-29",
   "status_url": "https://cobusgreyling.github.io/grok-bot-templates/api/v1/status.json",
-  "count": 49,
+  "count": 50,
   "start_url": "https://raw.githubusercontent.com/cobusgreyling/grok-bot-templates/main/START.md",
   "items": [
     {
@@ -779,6 +779,34 @@
         "ops",
         "onboarding",
         "calendar",
+        "l1"
+      ]
+    },
+    {
+      "id": "revision-locked-policy-guard",
+      "name": "Policy Guard",
+      "title": "Revision-locked quoting and policy verification",
+      "category": "ops",
+      "autonomy": "L1",
+      "tagline": "Every quote checked against approved revisions — automatic HOLD on pending drafts.",
+      "why": "Plain prompt-stuffed bots silently quote superseded rate sheets or expired promos once company policies pass ~100 records. Separating approved revisions from pending drafts behind a deterministic MCP gate prevents expensive quoting and dispatch mistakes before a message leaves.\n",
+      "plugins": [
+        "Teleion Org Brain"
+      ],
+      "featured": false,
+      "official_use_case": false,
+      "path": "templates/ops/revision-locked-policy-guard",
+      "profile_url": "https://raw.githubusercontent.com/cobusgreyling/grok-bot-templates/main/templates/ops/revision-locked-policy-guard/PROFILE.md",
+      "tree_url": "https://github.com/cobusgreyling/grok-bot-templates/tree/main/templates/ops/revision-locked-policy-guard",
+      "share_url": null,
+      "score": 100,
+      "grade": "A",
+      "ready": true,
+      "tags": [
+        "ops",
+        "mcp",
+        "quoting",
+        "guardrails",
         "l1"
       ]
     },

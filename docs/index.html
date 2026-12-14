@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Templates for Grok Bot</title>
-  <meta name="description" content="Stop pasting vibes. Design the Bot. Get a score. 49 operating contracts for Grok Bot — paste START.md, tap a team, or copy a PROFILE." />
+  <meta name="description" content="Stop pasting vibes. Design the Bot. Get a score. 50 operating contracts for Grok Bot — paste START.md, tap a team, or copy a PROFILE." />
   <link rel="canonical" href="https://cobusgreyling.github.io/grok-bot-templates/" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Templates for Grok Bot" />
@@ -342,9 +342,9 @@
     <h1>Paste a contract. Get a working Bot.</h1>
     <p class="lede">Stop pasting vibes. Every card is an L1 operating contract — job, never-list, first task, Bot Ready score. Copy the PROFILE into Edit Profile, or paste one URL into Setup and tap a team. v1.1.0.</p>
     <ul class="stats">
-      <li><strong>49</strong> templates</li>
+      <li><strong>50</strong> templates</li>
       <li><strong>10</strong> teams</li>
-      <li><strong>47</strong> skills</li>
+      <li><strong>48</strong> skills</li>
       <li><strong>8</strong> routines</li>
       <li><strong>100/100</strong> Bot Ready</li>
     </ul>
@@ -708,6 +708,7 @@ npx --yes github:cobusgreyling/grok-bot-templates score pr-reviewer --badge</pre
         <button type="button" data-plugin="LinkedIn">LinkedIn</button>
         <button type="button" data-plugin="Notion">Notion</button>
         <button type="button" data-plugin="Slack">Slack</button>
+        <button type="button" data-plugin="Teleion Org Brain">Teleion Org Brain</button>
         <button type="button" data-plugin="X">X</button>
       </div>
     </div>
@@ -1698,6 +1699,40 @@ npx --yes github:cobusgreyling/grok-bot-templates score pr-reviewer --badge</pre
       </li>
     </ol>
     <p class="never"><strong>Never</strong> send calendar invites · message the hire or the team · create accounts or grant access</p>
+  </details>
+</article>
+<article class="card" id="bot-revision-locked-policy-guard" data-cat="ops" data-id="revision-locked-policy-guard" data-name="Policy Guard" data-plugins="Teleion Org Brain" data-task="Connect to the Teleion Org Brain MCP server at https://app.teleionlabs.com/mcp/v1 (OAuth 2.1 or workspace Bearer key), call record_list_active to confirm the tenant workspace topics, then run record_lookup on one approved pricing policy and one pending draft or expired promo topic. Return the structured verification memo without sending any external message." data-featured="0" data-q="revision-locked-policy-guard policy guard revision-locked quoting and policy verification every quote checked against approved revisions — automatic hold on pending drafts. verify customer quote terms, callout fees, promo eligibility, refund thresholds, and operational sops against a revision-locked mcp vault before any reply is drafted. return exact approved citations or halt with an explicit hold report whenever an unapproved draft, expired promo, withdrawn revision, or missing record blocks answering.
+ plain prompt-stuffed bots silently quote superseded rate sheets or expired promos once company policies pass ~100 records. separating approved revisions from pending drafts behind a deterministic mcp gate prevents expensive quoting and dispatch mistakes before a message leaves.
+ teleion org brain ops mcp quoting guardrails l1 connect to the teleion org brain mcp server at https://app.teleionlabs.com/mcp/v1 (oauth 2.1 or workspace bearer key), call record_list_active to confirm the tenant workspace topics, then run record_lookup on one approved pricing policy and one pending draft or expired promo topic. return the structured verification memo without sending any external message.
+ ">
+  <div class="row">
+    <span class="cat">ops</span>
+    <span class="lvl">L1</span>
+    
+    <span class="score" title="Bot Ready score">100</span>
+  </div>
+  <h3>Policy Guard</h3>
+  <p>Every quote checked against approved revisions — automatic HOLD on pending drafts.</p>
+  <div class="pills"><span class="pill plugin">Teleion Org Brain</span></div>
+  <div class="actions">
+    <button type="button" class="copy primary" data-profile="revision-locked-policy-guard" data-copy="https://raw.githubusercontent.com/cobusgreyling/grok-bot-templates/main/templates/ops/revision-locked-policy-guard/PROFILE.md">Copy PROFILE</button>
+    <button type="button" class="copy" data-copy="https://raw.githubusercontent.com/cobusgreyling/grok-bot-templates/main/templates/ops/revision-locked-policy-guard/PROFILE.md">Copy URL</button>
+    <a href="https://raw.githubusercontent.com/cobusgreyling/grok-bot-templates/main/templates/ops/revision-locked-policy-guard/PROFILE.md">raw</a>
+    <a href="https://github.com/cobusgreyling/grok-bot-templates/tree/main/templates/ops/revision-locked-policy-guard">contract</a>
+    
+  </div>
+  <details class="how">
+    <summary>How to install this Bot</summary>
+    <ol>
+      <li>In Grok Bot: <strong>New → Create new agent</strong>. Name it <strong>Policy Guard</strong>.</li>
+      <li><strong>Bot actions → Edit Profile</strong>. Paste the PROFILE (button above copies it).</li>
+      <li>Connect plugins: <strong>Teleion Org Brain</strong>.</li>
+      <li>Stay at <strong>L1</strong>. Send the first task:
+        <blockquote>Connect to the Teleion Org Brain MCP server at https://app.teleionlabs.com/mcp/v1 (OAuth 2.1 or workspace Bearer key), call record_list_active to confirm the tenant workspace topics, then run record_lookup on one approved pricing policy and one pending draft or expired promo topic. Return the structured verification memo without sending any external message.</blockquote>
+        <button type="button" class="copy" data-copy="Connect to the Teleion Org Brain MCP server at https://app.teleionlabs.com/mcp/v1 (OAuth 2.1 or workspace Bearer key), call record_list_active to confirm the tenant workspace topics, then run record_lookup on one approved pricing policy and one pending draft or expired promo topic. Return the structured verification memo without sending any external message.">Copy first task</button>
+      </li>
+    </ol>
+    <p class="never"><strong>Never</strong> send customer emails, SMS, or quotes · auto-approve or publish draft policy revisions · issue refunds, credits, or fee waivers</p>
   </details>
 </article>
 <article class="card" id="bot-vendor-inbox" data-cat="ops" data-id="vendor-inbox" data-name="Vendor Inbox" data-plugins="Gmail, Google Drive" data-task="Scan this week's finance mail and the Drive vendor folder. Build a work list of invoices and renewals with vendor, amount, due date, and source. Draft one follow-up per overdue or missing-info vendor. Return the list and drafts; do not send chases or pay anything." data-featured="0" data-q="vendor-inbox vendor inbox invoice and renewal work list a vendor work list, not a chase bot. own a dated work list of invoices, renewals, and vendor follow-ups from mail and drive — amounts, due dates, and unsent chases. never send a chase and never pay.

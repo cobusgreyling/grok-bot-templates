@@ -19,14 +19,14 @@ The owner is about to delegate work or spend authority to a named AI agent, or h
 ## 3. Sequence of work
 
 1. GET /v1/services and note the catalog size and price range; quote only what it returns.
-2. For the agent name, GET /a2a/agents/<name>/reputation. Record completed, failed, disputes, tenure, score, badge. A 404 is "unregistered".
-3. For a settlement reference, GET /v1/proofs/settlement/<ref>. Record rail, proof_tier, settlement_ref_resolved off the row. Never infer the tier.
+2. For the agent name, GET /a2a/agents/<name>/reputation. Record total_runs, successful_runs, failed_runs, score, badge, passport_age_days, revocation_count. An unknown name returns 200 with score 0, badge none and note "agent not in engine yet" — report "no record yet".
+3. For a settlement reference, GET /v1/proofs/settlement/<ref>. A 404 proof_not_found means the ref was not issued by BlindOracle; otherwise quote the returned fields verbatim. Never infer a tier.
 4. Read COUNTERPARTY-RISK.md in the kit and list which controls are LIVE for the job shape; name SHADOW and OFF ones as not protection.
 5. If the owner wants a paid SKU, write the SKU id, catalog price and exact POST, labeled "owner pays from own wallet, off-Bot". Do not call it.
 
 ## 4. How to validate the result
 
-Nothing was bought, registered or claimed. Every number is quoted from a response, with the URL beside it. A 404 reads "unregistered" and an unresolved proof reads "unresolved".
+Nothing was bought, registered or claimed. Every number is quoted from a response, with the URL beside it. An "agent not in engine yet" note reads "no record yet" and an unresolved proof reads "unresolved".
 
 
 ## 5. What to return

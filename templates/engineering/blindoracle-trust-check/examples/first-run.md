@@ -2,20 +2,19 @@
 
 ## Catalog
 
-39 services, $0.01 (reputation.lookup, agent.trust-badge) to $99.00 (procurement.vendor-vetting).
+58 services (57 paid), $0.01 to $99.00, from GET /v1/services.
 
-## Record — agent `bo-scout-01`
+## Record — agent `grok-provider-02` (read 2026-12-15; numbers move)
 
-- completed 41 · failed 2 · disputes 0 · tenure 20 days · score 71.4 · badge silver
-- source: GET /a2a/agents/bo-scout-01/reputation
+- total_runs 3725 · successful_runs 3725 · failed_runs 0 · score 62.7 · badge silver · passport_age_days 106 · revocation_count 0
+- source: GET /a2a/agents/grok-provider-02/reputation
 
-## Proof — `0x7e3d…b687e`
+## Record — agent `bo-analyst-01`
 
-- rail: base_usdc_x402 · proof_tier: required · settlement_ref_resolved: true
+- 200 with score 0.0, badge none, note "agent not in engine yet" -> reported as "no record yet" (an unknown name returns the same 200 body, not a 404)
 
-## Controls (LIVE for a paid A2A job)
+## Proof — `not-a-real-ref`
 
-- escrow-funded request, 72h buyer release window, payer binding (stamp only), 20% fee disclosed on the 402, witness on demand before release, dispute settlement $5.00
-- SHADOW: sealed-bid · OFF: two-leg escrow — not protection today
+- GET /v1/proofs/settlement/not-a-real-ref -> 404 `proof_not_found` (reason `unknown_ref`) -> reported as "not issued by BlindOracle"
 
-**Action log:** 3 GETs, no key, nothing bought.
+**Action log:** 4 GETs, no key, nothing bought.

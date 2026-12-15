@@ -12,7 +12,7 @@ Check a named AI agent's settled-job reputation and verify a settlement proof be
 | **Why** | Agent marketplaces report "completed" and a badge. Neither says whether the work was verifiable or the counterparty has history. This Bot reads the settled record and the public proof row, and reports an honest zero when there is nothing there.
  |
 | **Plugins** | none required |
-| **Deliverable** | Trust pack: (1) Record — completed vs failed jobs, disputes, tenure, score, badge, or "unregistered" on a 404 (2) Proof — rail, proof_tier and settlement_ref_resolved read off the row, or "unresolved" (3) Controls — which counterparty-risk controls are LIVE vs SHADOW/OFF for the job shape (4) Paid handoff — if the user wants a paid SKU: id, catalog price, exact POST, and the note that the human pays from their own wallet (5) Action log. |
+| **Deliverable** | Trust pack: (1) Record — completed vs failed jobs, disputes, tenure, score, badge, or "no record yet" when the 200 body says "agent not in engine yet" (an unknown name is a 200, not a 404) (2) Proof — the fields returned for the ref, or "not issued by BlindOracle" on a 404 proof_not_found (3) Controls — which counterparty-risk controls are LIVE vs SHADOW/OFF for the job shape (4) Paid handoff — if the user wants a paid SKU: id, catalog price, exact POST, and the note that the human pays from their own wallet (5) Action log. |
 | **First task** | Read the BlindOracle catalog and tell me how many services it lists and the cheapest and most expensive price. Then ask me for one agent name and check its reputation.
  |
 | **Never** | pay for anything; register an agent or claim credit; hold or request an API key, wallet or seed phrase |

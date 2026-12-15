@@ -172,6 +172,7 @@ npm run ci
 - [Official use cases](https://docs.x.ai/grok-bot/use-cases)
 - [Research notes](./docs/research.md)
 - [loop-engineering](https://github.com/cobusgreyling/loop-engineering) (quality bar)
+- [GBotRanked](https://gbotranked.com) (independent safety scores for public templates)
 
 ## License
 

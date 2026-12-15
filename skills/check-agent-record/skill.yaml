@@ -1,0 +1,26 @@
+id: check-agent-record
+name: Check Agent Record
+when_to_use: >
+  The owner is about to delegate work or spend authority to a named AI
+  agent, or has been handed a BlindOracle settlement reference, and wants
+  the settled record and the proof read before trusting either — from free
+  public endpoints, with nothing bought.
+inputs:
+  - Agent name (as registered on BlindOracle) and/or a settlement reference
+  - The BlindOracle API base (https://api.craigmbrown.com) — public, no key
+sequence:
+  - GET /v1/services and note the catalog size and price range; quote only what it returns.
+  - For the agent name, GET /a2a/agents/<name>/reputation. Record total_runs, successful_runs, failed_runs, score, badge, passport_age_days, revocation_count. An unknown name returns 200 with score 0, badge none and note "agent not in engine yet" — report "no record yet".
+  - For a settlement reference, GET /v1/proofs/settlement/<ref>. A 404 proof_not_found means the ref was not issued by BlindOracle; otherwise quote the returned fields verbatim. Never infer a tier.
+  - Read COUNTERPARTY-RISK.md in the kit and list which controls are LIVE for the job shape; name SHADOW and OFF ones as not protection.
+  - If the owner wants a paid SKU, write the SKU id, catalog price and exact POST, labeled "owner pays from own wallet, off-Bot". Do not call it.
+validate: >
+  Nothing was bought, registered or claimed. Every number is quoted from a
+  response, with the URL beside it. An "agent not in engine yet" note reads "no record yet" and an
+  unresolved proof reads "unresolved".
+returns: >
+  Trust pack: record, proof, LIVE controls, paid handoff (if any), action log.
+approval: >
+  Reads only. Any paid call is L2+ and is made by the owner, never the Bot.
+owners:
+  - blindoracle-trust-check

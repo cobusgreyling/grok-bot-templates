@@ -43,7 +43,7 @@ Team files:
 
 ## Index
 
-49 templates. No profile text here — fetch PROFILE.md.
+50 templates. No profile text here — fetch PROFILE.md.
 
 | Name | Why | Category | Lvl | Plugins | Folder |
 | --- | --- | --- | --- | --- | --- |
@@ -78,6 +78,7 @@ Team files:
 | New Hire Ramp | A week-one plan a manager can edit — invites stay in draft. | ops | L1 | Google Calendar, Slack | [templates/ops/new-hire-ramp/](templates/ops/new-hire-ramp/) |
 | Vendor Inbox | A vendor work list, not a chase bot. | ops | L1 | Gmail, Google Drive | [templates/ops/vendor-inbox/](templates/ops/vendor-inbox/) |
 | Calendar Defender | Draft the decline. Never move the meeting yourself. | personal | L1 | Google Calendar, Slack | [templates/personal/calendar-defender/](templates/personal/calendar-defender/) |
+| Grok Clock | Hours ahead or behind an even weekly burn — never a guessed percent. | personal | L1 | — | [templates/personal/grok-clock/](templates/personal/grok-clock/) |
 | Inbox Triage | Buckets and drafts — never send, never delete, never unsubscribe. | personal | L1 | Gmail | [templates/personal/inbox-triage/](templates/personal/inbox-triage/) |
 | Subscription Audit | Evidence of last use, then a list — you click cancel. | personal | L1 | Gmail | [templates/personal/subscription-audit/](templates/personal/subscription-audit/) |
 | Travel Desk | Sanity-check the trip. Never book. Never pay. | personal | L1 | Gmail, Google Calendar | [templates/personal/travel-desk/](templates/personal/travel-desk/) |

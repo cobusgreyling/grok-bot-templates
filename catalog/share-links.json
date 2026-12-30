@@ -1,5 +1,7 @@
 {
-  "updated": "2026-08-29",
+  "updated": "2026-12-30",
   "note": "Official Add-to-Grok share URLs published from a clean account. Keys are template ids. See docs/publish-share-links.md.",
-  "links": {}
+  "links": {
+    "grok-clock": "https://x.ai/bot/0xGJAZ6K35ajzN2LLUhkW"
+  }
 }

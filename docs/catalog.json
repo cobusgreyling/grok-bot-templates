@@ -7,10 +7,10 @@
   "start_url": "https://raw.githubusercontent.com/cobusgreyling/grok-bot-templates/main/START.md",
   "pages_url": "https://cobusgreyling.github.io/grok-bot-templates/",
   "counts": {
-    "templates": 49,
+    "templates": 50,
     "teams": 10,
-    "skills": 47,
-    "routines": 8,
+    "skills": 48,
+    "routines": 9,
     "patterns": 12
   },
   "templates": [
@@ -846,6 +846,31 @@
       ]
     },
     {
+      "id": "grok-clock",
+      "name": "Grok Clock",
+      "title": "Weekly Grok Bot usage pace",
+      "category": "personal",
+      "autonomy": "L1",
+      "tagline": "Hours ahead or behind an even weekly burn — never a guessed percent.",
+      "why": "Weekly limits are easy to burn early or leave unused. This Bot reads the owner's own usage report and translates percent used into hours or days versus an even 7-day pace.\n",
+      "plugins": [],
+      "featured": false,
+      "official_use_case": false,
+      "path": "templates/personal/grok-clock",
+      "profile_url": "https://raw.githubusercontent.com/cobusgreyling/grok-bot-templates/main/templates/personal/grok-clock/PROFILE.md",
+      "tree_url": "https://github.com/cobusgreyling/grok-bot-templates/tree/main/templates/personal/grok-clock",
+      "share_url": "https://x.ai/bot/0xGJAZ6K35ajzN2LLUhkW",
+      "score": 100,
+      "grade": "A",
+      "ready": true,
+      "tags": [
+        "personal",
+        "usage",
+        "pace",
+        "l1"
+      ]
+    },
+    {
       "id": "inbox-triage",
       "name": "Inbox Triage",
       "title": "Inbox zero without living in Gmail",
@@ -1470,6 +1495,10 @@
       "name": "Audit Subscriptions"
     },
     {
+      "id": "check-usage-pace",
+      "name": "Check Usage Pace"
+    },
+    {
       "id": "cited-research",
       "name": "Cited Research"
     },
@@ -1655,6 +1684,12 @@
     }
   ],
   "routines": [
+    {
+      "id": "daily-usage-pace",
+      "name": "Daily Usage Pace",
+      "owner": "grok-clock",
+      "cadence": "day 07:00 in the owner's timezone, including weekends"
+    },
     {
       "id": "nightly-outbound-research",
       "name": "Nightly Outbound Research",

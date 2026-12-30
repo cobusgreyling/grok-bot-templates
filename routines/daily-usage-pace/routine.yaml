@@ -1,0 +1,29 @@
+id: daily-usage-pace
+name: Daily Usage Pace
+owner: grok-clock
+cadence: day 07:00 in the owner's timezone, including weekends
+skill: check-usage-pace
+input_source: >
+  Owner's Grok Bot subscription usage report (percent of weekly limit
+  used, next reset time). The limit may be shared with other apps on
+  the plan.
+expected_result: >
+  One or two short friendly sentences on hours or days ahead or behind
+  an even weekly pace, plus percent used, projected end-of-week percent,
+  and reset time in the owner's timezone. Plan and settings unchanged.
+approval_boundary: >
+  Do not change the plan, on-demand usage, spend limits, or data-sharing
+  settings. Do not message anyone but the owner. Do not invent a usage
+  number or reset time that is not in the report.
+missing_source: >
+  If the usage report cannot be read, say so in one line and stop. Do
+  not invent a usage number or reset time, and do not reuse yesterday's
+  percent as if it were current.
+test_first: true
+prompt: >
+  Run check-usage-pace from the owner's Grok Bot subscription usage
+  report. Lead with hours or days ahead or behind an even 7-day pace.
+  Include percent used, projected end-of-week percent, and reset time
+  in the owner's timezone. If the usage report cannot be read, say so
+  in one line and stop. Do not change the plan or message anyone but
+  the owner.

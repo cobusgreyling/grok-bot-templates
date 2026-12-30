@@ -50,7 +50,7 @@ Paste the raw `PROFILE.md` into **Bot actions → Edit Profile**. Connect the pl
 | [Inbox Triage](templates/personal/inbox-triage/) | Buckets and drafts — never send | [PROFILE.md](https://raw.githubusercontent.com/cobusgreyling/grok-bot-templates/main/templates/personal/inbox-triage/PROFILE.md) |
 | [Research Desk](templates/research/research-desk/) | Claims, evidence, disagreements, not-found | [PROFILE.md](https://raw.githubusercontent.com/cobusgreyling/grok-bot-templates/main/templates/research/research-desk/PROFILE.md) |
 
-Full catalog: **49 templates · 10 teams · 47 skills · 8 routines**. All stable templates score **100/100** Bot Ready.
+Full catalog: **50 templates · 10 teams · 48 skills · 9 routines**. All stable templates score **100/100** Bot Ready.
 
 ## CLI (optional)
 

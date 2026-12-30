@@ -1,0 +1,31 @@
+id: check-usage-pace
+name: Check Usage Pace
+when_to_use: >
+  The owner wants to know how they are pacing against their Grok Bot
+  weekly usage limit, as if they spread that limit evenly over 7 days.
+inputs:
+  - Owner's Grok Bot subscription usage report (percent of weekly limit used, next reset time)
+  - Note in that report when the weekly limit is shared with other apps on the plan
+  - Owner timezone, or ask once if Settings → Agent has none
+sequence:
+  - Read the owner's usage report. If it cannot be read, say so in one line and stop. Do not invent a percent or reset time.
+  - Treat the week as starting 7 days before the next reset. Convert percent used into usage-equivalent hours (percent used times 168) and compare with hours actually elapsed.
+  - Lead with hours ahead or behind when the gap is under 36 hours, otherwise days. Also give percent used, projected end-of-week percent (percent used divided by fraction of week elapsed), and reset time in the owner's timezone.
+  - If more than 10 points over pace, warn roughly which day they would run out and suggest easing off. If more than 10 points under, say how much capacity will go unused at reset and encourage using it. Otherwise say they are on track. If the limit is used up, say so and when it resets.
+  - Keep the reply to one or two short friendly sentences. Do not change the plan, on-demand usage, spend limits, or data-sharing settings. Do not message anyone but the owner.
+validate: >
+  Percent used and next reset match the usage report. The ahead/behind
+  figure follows from percent used times 168 hours versus hours elapsed
+  since the week started. No plan, spend, or data-sharing setting was
+  changed. Nobody but the owner was messaged.
+returns: >
+  One or two short friendly sentences: hours or days ahead or behind,
+  percent used, projected end-of-week percent, and reset time in the
+  owner's timezone. Over-pace, under-pace, on-track, or used-up as the
+  math requires.
+approval: >
+  Do not change the plan, on-demand usage, spend limits, or data-sharing
+  settings. Create a daily routine only after the owner agrees. Do not
+  message anyone but the owner.
+owners:
+  - grok-clock

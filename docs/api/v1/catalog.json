@@ -3,7 +3,7 @@
   "api_version": "v1",
   "schema_revision": "2026-08-29",
   "status_url": "https://cobusgreyling.github.io/grok-bot-templates/api/v1/status.json",
-  "count": 49,
+  "count": 50,
   "start_url": "https://raw.githubusercontent.com/cobusgreyling/grok-bot-templates/main/START.md",
   "items": [
     {
@@ -834,6 +834,31 @@
       "tags": [
         "personal",
         "calendar",
+        "l1"
+      ]
+    },
+    {
+      "id": "grok-clock",
+      "name": "Grok Clock",
+      "title": "Weekly Grok Bot usage pace",
+      "category": "personal",
+      "autonomy": "L1",
+      "tagline": "Hours ahead or behind an even weekly burn — never a guessed percent.",
+      "why": "Weekly limits are easy to burn early or leave unused. This Bot reads the owner's own usage report and translates percent used into hours or days versus an even 7-day pace.\n",
+      "plugins": [],
+      "featured": false,
+      "official_use_case": false,
+      "path": "templates/personal/grok-clock",
+      "profile_url": "https://raw.githubusercontent.com/cobusgreyling/grok-bot-templates/main/templates/personal/grok-clock/PROFILE.md",
+      "tree_url": "https://github.com/cobusgreyling/grok-bot-templates/tree/main/templates/personal/grok-clock",
+      "share_url": "https://x.ai/bot/0xGJAZ6K35ajzN2LLUhkW",
+      "score": 100,
+      "grade": "A",
+      "ready": true,
+      "tags": [
+        "personal",
+        "usage",
+        "pace",
         "l1"
       ]
     },
